@@ -1,0 +1,190 @@
+{
+  "users": [
+    {
+      "name": "dev",
+      "email": "devsundardevika@gmail.com",
+      "password": "$2b$10$oVXeiZ.qcImgaqjTOOe4IOkXr0nzp.VI6qq42dAjBH4YhltL9lNia",
+      "role": "student",
+      "_id": "gbjwu5z8z"
+    },
+    {
+      "name": "maya",
+      "email": "itsmeg2002@gmail.com",
+      "password": "$2b$10$l9H/MawNVj4O6/dU3TbWb.VGOU5WhpKmzJOMROCufOXAQgdpzrv1C",
+      "role": "mentor",
+      "_id": "8gnommnkd"
+    }
+  ],
+  "courses": [
+    {
+      "title": "how to improve the confidence ",
+      "description": " communication is more powerful in conversation",
+      "category": "communication",
+      "mentorId": "gbjwu5z8z",
+      "mentorName": "dev",
+      "thumbnail": "",
+      "createdAt": "2026-05-29T09:20:53.676Z",
+      "_id": "v3libev6y"
+    }
+  ],
+  "videos": [
+    {
+      "courseId": "v3libev6y",
+      "title": "how to improve the confidence  - Introduction Lecture",
+      "description": "Core syllabus lecture video",
+      "videoUrl": "https://ais-dev-xhze4il6qzfv5dydllyqdg-80944828366.asia-southeast1.run.app/uploads/1780046453677-630677489.webm",
+      "publicId": "local-1780046453677-630677489.webm",
+      "createdAt": "2026-05-29T09:20:53.677Z",
+      "_id": "54saryb7t"
+    },
+    {
+      "courseId": "v3libev6y",
+      "title": "cofidence",
+      "description": "improve the confidence  ",
+      "videoUrl": "https://ais-dev-xhze4il6qzfv5dydllyqdg-80944828366.asia-southeast1.run.app/uploads/1780047211064-409955374.webm",
+      "publicId": "local-1780047211064-409955374.webm",
+      "createdAt": "2026-05-29T09:33:31.071Z",
+      "_id": "wh8w1yvrh"
+    },
+    {
+      "courseId": "v3libev6y",
+      "title": "communication",
+      "description": "confidence",
+      "videoUrl": "http://localhost:3000/uploads/1780112945784-820759052.webm",
+      "publicId": "local-1780112945784-820759052.webm",
+      "createdAt": "2026-05-30T03:49:06.078Z",
+      "_id": "4q5l7s8d0"
+    }
+  ],
+  "notes": [
+    {
+      "courseId": "v3libev6y",
+      "title": "S.devika",
+      "pdfUrl": "https://ais-dev-xhze4il6qzfv5dydllyqdg-80944828366.asia-southeast1.run.app/uploads/1780048450860-786690060.pdf",
+      "secure_url": "https://ais-dev-xhze4il6qzfv5dydllyqdg-80944828366.asia-southeast1.run.app/uploads/1780048450860-786690060.pdf",
+      "public_id": "local-1780048450860-786690060.pdf",
+      "publicId": "local-1780048450860-786690060.pdf",
+      "category": "General Notes",
+      "createdAt": "2026-05-29T09:54:10.978Z",
+      "_id": "8agt60ibj"
+    },
+    {
+      "courseId": "v3libev6y",
+      "title": "S.devika",
+      "pdfUrl": "http://localhost:3000/uploads/1780113001743-876616681.pdf",
+      "secure_url": "http://localhost:3000/uploads/1780113001743-876616681.pdf",
+      "public_id": "local-1780113001743-876616681.pdf",
+      "publicId": "local-1780113001743-876616681.pdf",
+      "category": "General Notes",
+      "createdAt": "2026-05-30T03:50:02.198Z",
+      "_id": "ic6jjxg7n"
+    }
+  ],
+  "quizzes": [
+    {
+      "courseId": "v3libev6y",
+      "title": "communication",
+      "description": "improve the confidence in communication",
+      "questions": [
+        {
+          "_id": "q-1780050543549-0",
+          "text": "What is communication?",
+          "options": [
+            "Sleeping",
+            "Sharing ideas and information",
+            "Playing games",
+            "Watching movies"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "_id": "q-1780050543549-1",
+          "text": "How does confidence help communication?",
+          "options": [
+            "Creates fear",
+            "Stops conversations",
+            "Helps people speak clearly and effectively",
+            "Reduces knowledge"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "_id": "q-1780050543549-2",
+          "text": "Which of the following is a sign of confident communication?",
+          "options": [
+            "Looking down always",
+            "Weak voice",
+            "Eye contact",
+            "Avoiding people"
+          ],
+          "answerIndex": 2
+        }
+      ],
+      "createdAt": "2026-05-29T10:29:03.549Z",
+      "_id": "ukjyn1ous"
+    }
+  ],
+  "scores": [
+    {
+      "quizId": "ukjyn1ous",
+      "courseId": "v3libev6y",
+      "studentId": "gbjwu5z8z",
+      "studentName": "dev",
+      "score": 3,
+      "totalQuestions": 3,
+      "percentage": 100,
+      "completedAt": "2026-05-29T10:29:20.336Z",
+      "_id": "jfv7g7lt6"
+    },
+    {
+      "quizId": "ukjyn1ous",
+      "courseId": "v3libev6y",
+      "studentId": "8gnommnkd",
+      "studentName": "maya",
+      "score": 2,
+      "totalQuestions": 3,
+      "percentage": 67,
+      "completedAt": "2026-05-30T04:23:15.663Z",
+      "_id": "7vckxnk6s"
+    }
+  ],
+  "messages": [
+    {
+      "room": "v3libev6y",
+      "senderId": "gbjwu5z8z",
+      "senderName": "dev",
+      "senderRole": "student",
+      "text": "hii guyss",
+      "createdAt": "2026-05-29T11:05:21.885Z",
+      "_id": "aw8dufa9i"
+    },
+    {
+      "room": "v3libev6y",
+      "senderId": "8gnommnkd",
+      "senderName": "maya",
+      "senderRole": "mentor",
+      "text": "hii dev",
+      "createdAt": "2026-05-30T04:21:17.699Z",
+      "_id": "qowy98ec7"
+    },
+    {
+      "room": "general",
+      "senderId": "gbjwu5z8z",
+      "senderName": "dev",
+      "senderRole": "student",
+      "text": "hii",
+      "createdAt": "2026-07-15T11:42:06.603Z",
+      "_id": "vneojkyh5"
+    }
+  ],
+  "categories": [
+    {
+      "name": "communication",
+      "_id": "rk37mmet4"
+    },
+    {
+      "name": "ai videos",
+      "_id": "ynws3585p"
+    }
+  ]
+}

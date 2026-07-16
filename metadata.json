@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SkillSphere",
+  "description": "A clean, modern, and response-friendly learning platform featuring course materials, video lectures, PDF notes, quiz assessments, scoreboard standings, and live chat between students and mentors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
